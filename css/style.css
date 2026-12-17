@@ -1,0 +1,234 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #3B2417;
+    line-height: 1.6;
+}
+
+/* Bagian header */
+#utama {
+    background-color: #6f4e37;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+#utama h1 {
+    color: #fff0d9;
+    font-size: 32px;
+}
+
+#utama p {
+    color: #ffe0bd;
+}
+
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: #cc8b60;
+}
+
+.menu{
+    display: flex; gap: 24px;
+}
+/* Menu navigasi */
+nav {
+    
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #5c3825;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c06b3e;
+}
+
+.logo{
+    color: #5c3825;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+/* Bagian utama */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #8b4513;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #5c493b;
+}
+
+/* Bagian produk */
+.kartu-produk {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    padding: 32px;
+}
+
+.produk {
+    border: 1px solid #ccc;
+    background-color: #e7aa86;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.produk h3 {
+    color: #8b4513;
+    margin-bottom: 5px;
+}
+
+.produk p:last-child {
+    color: #a0522d;
+    font-weight: bold;
+}
+
+/* Bagian informasi */
+aside {
+    background-color: #f2d5b5;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+aside a {
+    display: inline-block;
+    background-color: #6f4e37;
+    color: white;
+    padding: 8px 15px;
+    margin-top: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+aside a:hover {
+    background-color: #a66b45;
+}
+
+/* Bagian footer */
+footer {
+    background-color: #3B2417;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: #f5dfc8;
+}
+
+footer a {
+    color: #ffd59e;
+    text-decoration: none;
+}
+
+@media(max-width:600px){
+   .site-header{
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 15px;
+   }
+
+   .kartu-produk{
+    justify-content: center;
+    gap: 12px;
+   }
+
+   #main{
+    padding: 12px;
+    margin: auto;
+   }
+}
+img{
+    margin: 12px;
+    border-radius: 20px;
+}
+
+.tombol-keranjang{
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0.3s;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.tombol-keranjang{
+    background-color: #a66b45;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.tombol-keranjang{
+    transform: scale(0.95);
+    background-color: #5c3825;
+}
+
+/* Halaman keranjang */
+.keranjang {
+    background-color: #f2d5b5;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 30px auto;
+}
+
+.keranjang h2 {
+    color: #8b4513;
+    margin-bottom: 15px;
+}
+
+.ringkasan {
+    background-color: #fff8f0;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.ringkasan h3 {
+    color: #8b4513;
+    margin-bottom: 10px;
+}
+
+.ringkasan p {
+    margin: 8px 0;
+}
+
+.keranjang a {
+    color: #6f4e37;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.keranjang a:hover {
+    color: #a66b45;
+}

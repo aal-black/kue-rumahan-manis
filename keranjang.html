@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang - Kue Rumahan Manis</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header id="utama">
+    <h1>Kue Rumahan Manis</h1>
+    <p>Kue dengan rasa enak dan harga terjangkau</p>
+</header>
+
+<header class="site-header">
+    <div class="logo">Kue Rumahan</div>
+
+    <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang kami.html">Tentang Kami</a>
+        <a href="kontak.html">Kontak</a>
+        <a href="keranjang.html">Keranjang 🛒</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="keranjang">
+        <h2>Keranjang Belanja</h2>
+
+        <p>Berikut adalah daftar produk yang kamu pilih.</p>
+
+        <div id="isi-keranjang">
+            <p>Keranjang masih kosong.</p>
+        </div>
+
+        <div class="ringkasan">
+            <h3>Ringkasan Pembayaran</h3>
+
+            <p id="subtotal">Subtotal: Rp0</p>
+
+            <p id="diskon">Diskon: Rp0</p>
+
+            <h3 id="total-belanja">
+                Total Pembayaran: Rp0
+            </h3>
+        </div>
+
+        <button type="button"
+                class="tombol-keranjang"
+                onclick="pesanSekarang()">
+            Pesan Sekarang
+        </button>
+
+        <button type="button"
+        class="tombol-keranjang"
+        onclick="cetakStruk()">
+            Cetak Struk
+        </button>
+
+        <br><br>
+
+        <a href="produk.html">Kembali Belanja</a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Alamat: Kuala Pembuang, Kalimantan Tengah</p>
+    <p>&copy; 2026 Kue Rumahan Manis</p>
+</footer>
+
+<script src="js/keranjang.js"></script>
+
+</body>
+</html>

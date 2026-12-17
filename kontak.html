@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Kue Rumahan Manis</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header id="utama">
+    <h1>Kue Rumahan Manis</h1>
+    <p>Kue dengan rasa enak dan harga terjangkau</p>
+</header>
+
+<header class="site-header">
+    <div class="logo">Kue Rumahan</div>
+
+    <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang kami.html">Tentang Kami</a>
+        <a href="kontak.html">Kontak</a>
+        <a href="keranjang.html">keranjang</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>
+            Ingin memesan kue atau bertanya tentang produk kami?
+            Silakan hubungi Kue Rumahan Manis melalui informasi berikut.
+        </p>
+    </section>
+
+    <section>
+
+        <div class="kontak-info">
+            <h3>Informasi Kontak</h3>
+
+            <p><strong>Nama Usaha:</strong> Kue Rumahan Manis</p>
+
+            <p><strong>Alamat:</strong> Kuala Pembuang,
+            Kalimantan Tengah</p>
+
+            <p><strong>WhatsApp:</strong> 081234567890</p>
+
+            <p><strong>Instagram:</strong> @kue_rumahan</p>
+
+            <a href="https://wa.me/6281234567890"
+               target="_blank" class="tombol-kontak">
+                Pesan melalui WhatsApp
+            </a>
+        </div>
+
+        <div>
+            <h3>Kirim Pesan</h3>
+
+            <form action="https://wa.me/6281234567890"
+                  method="get" target="_blank">
+
+                <label for="nama">Nama</label>
+                <input type="text" id="nama"
+                       placeholder="Masukkan nama kamu" required>
+
+                <label for="pesan">Pesan atau Pesanan</label>
+                <textarea id="pesan"
+                          placeholder="Tulis pesan atau pesanan kamu"
+                          rows="5" required></textarea>
+
+                <button type="submit">
+                    Kirim Pesan
+                </button>
+            </form>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Alamat: Kuala Pembuang, Kalimantan Tengah</p>
+    <p>Instagram: @kue_rumahan</p>
+    <p>&copy; 2026 Kue Rumahan Manis</p>
+</footer>
+
+<script>
+function kirimPesan() {
+    let nama = document.getElementById("nama").value;
+    let pesan = document.getElementById("pesan").value;
+
+    if (nama.trim() === "" || pesan.trim() === "") {
+        alert("Nama dan pesan harus diisi!");
+        return;
+    }
+
+    let teks = "Halo Kue Rumahan Manis, saya " +
+               nama + ". " + pesan;
+
+    window.open(
+        "https://wa.me/6281234567890?text=" +
+        encodeURIComponent(teks),
+        "_blank"
+    );
+}
+</script>
+
+</body>
+</html>
+```
